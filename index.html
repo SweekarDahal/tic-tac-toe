@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="msg-container hide">
+            <p class="msg"></p>
+            <button class="new-game">New game</button>
+        </div>
+        <h1>Tic-Tac-Toe Game</h1>
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset-btn">Reset</button>
+    </main>
+    <script src="script.js">
+        /*
+let msg = document.querySelector(".msg");
+let r = 0, g = 0, b = 0;
+let colorChange = () => {
+    r = Math.floor(Math.random() * 256);
+    g = Math.floor(Math.random() * 256);
+    b = Math.floor(Math.random() * 256);
+    msg.style.color = `rgb(${r}, ${g}, ${b})`;
+}
+setInterval(colorChange , 500);
+
+
+
+let letter = msg.innerText.split("");
+    msg.innerHTML = letter.map(letter => `<span>${letter}</span>`).join("");
+let spans = document.querySelectorAll(".msg span");
+let color = ["red", "green", "blue"];
+let index = 0;
+let changeColor = () => {
+    spans.forEach((span, i) => {
+        span.style.color = color[(i + index) % color.length];
+        
+    })
+    index++;
+}
+    setInterval(changeColor, 500); 
+*/
+    </script>
+</body>
+</html>
